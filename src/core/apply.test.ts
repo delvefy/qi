@@ -101,6 +101,8 @@ describe('apply', () => {
     expect(long.pendingOffline?.creditedMs).toBe(3_600_000);
     expect(long.log.at(-1)!.key).toBe('seclusion');
     expect(apply(long, { type: 'DISMISS_OFFLINE' }, T0 + 3_600_001).pendingOffline).toBeNull();
+    // Nothing gathered (no techniques yet): no popup.
+    expect(apply(newGame(1, T0), { type: 'RETURN_FROM_SECLUSION' }, T0 + 3_600_000).pendingOffline).toBeNull();
     // Clock moved backwards: nothing credited.
     expect(apply(s, { type: 'RETURN_FROM_SECLUSION' }, T0 - 10_000).qi.eq(0)).toBe(true);
   });

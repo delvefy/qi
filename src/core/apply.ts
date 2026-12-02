@@ -119,7 +119,7 @@ function reduce(s: GameState, a: Action, now: number): GameState {
     case 'RETURN_FROM_SECLUSION': {
       const elapsedMs = now - s.lastSeen;
       const { state, gained, creditedMs } = offlineProgress(s, elapsedMs);
-      if (creditedMs < balance.offlinePopupMinMs) return state;
+      if (creditedMs < balance.offlinePopupMinMs || gained.lte(0)) return state;
       const prev = s.pendingOffline;
       return withLog(
         {
