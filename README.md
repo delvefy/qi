@@ -21,4 +21,3 @@ See [CLAUDE.md](CLAUDE.md) for architecture, adding content and save migrations,
 [BACKLOG.md](BACKLOG.md) for the roadmap.
 
 Icons: [game-icons.net](https://game-icons.net) (CC BY 3.0). Full credits are on the in-game Credits screen.
-test1
