@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "savedAt": 1700000540000,
+  "state": {
+    "version": 1,
+    "qi": "49538.685393337",
+    "totalQiEarned": "22635236.0325",
+    "realm": 2,
+    "stage": 1,
+    "techniques": {
+      "breathing-method": 79,
+      "lotus-posture": 62,
+      "gathering-array": 45,
+      "pill-refinement": 24,
+      "sword-intent": 3,
+      "heaven-resonance": 0
+    },
+    "upgrades": [
+      "steady-breath",
+      "ninefold-pulse",
+      "lotus-heart-sutra",
+      "meridian-clearing",
+      "array-inscription",
+      "heavens-patience"
+    ],
+    "failStreak": 0,
+    "rng": 4167086926,
+    "stats": {
+      "clicks": 1620,
+      "breakthroughs": 13,
+      "failures": 1,
+      "techniquesBought": 213,
+      "startedAt": 1700000000000,
+      "playMs": 540000,
+      "offlineMs": 0,
+      "qiFromClicks": "7050772.7075000005",
+      "bestQiPerSec": "357183"
+    },
+    "log": [
+      {
+        "seq": 0,
+        "t": 1700000000000,
+        "key": "awaken",
+        "params": {}
+      },
+      {
+        "seq": 1,
+        "t": 1700000003500,
+        "key": "firstTechnique",
+        "params": {
+          "technique": "Turtle Breathing Method"
+        }
+      },
+      {
+        "seq": 2,
+        "t": 1700000015500,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Second Layer"
+        }
+      },
+      {
+        "seq": 3,
+        "t": 1700000040000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Third Layer"
+        }
+      },
+      {
+        "seq": 4,
+        "t": 1700000068000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Fourth Layer"
+        }
+      },
+      {
+        "seq": 5,
+        "t": 1700000096500,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Steady Breath"
+        }
+      },
+      {
+        "seq": 6,
+        "t": 1700000108000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Fifth Layer"
+        }
+      },
+      {
+        "seq": 7,
+        "t": 1700000121000,
+        "key": "firstTechnique",
+        "params": {
+          "technique": "Lotus Posture"
+        }
+      },
+      {
+        "seq": 8,
+        "t": 1700000137000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Sixth Layer"
+        }
+      },
+      {
+        "seq": 9,
+        "t": 1700000174000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Seventh Layer"
+        }
+      },
+      {
+        "seq": 10,
+        "t": 1700000204500,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Ninefold Pulse"
+        }
+      },
+      {
+        "seq": 11,
+        "t": 1700000214000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Eighth Layer"
+        }
+      },
+      {
+        "seq": 12,
+        "t": 1700000247000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Qi Condensation",
+          "stage": "Ninth Layer"
+        }
+      },
+      {
+        "seq": 13,
+        "t": 1700000290000,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Lotus Heart Sutra"
+        }
+      },
+      {
+        "seq": 14,
+        "t": 1700000300500,
+        "key": "newRealm",
+        "params": {
+          "realm": "Foundation Establishment"
+        }
+      },
+      {
+        "seq": 15,
+        "t": 1700000302500,
+        "key": "firstTechnique",
+        "params": {
+          "technique": "Spirit-Gathering Array"
+        }
+      },
+      {
+        "seq": 16,
+        "t": 1700000337000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Foundation Establishment",
+          "stage": "Middle"
+        }
+      },
+      {
+        "seq": 17,
+        "t": 1700000378000,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Meridian Clearing"
+        }
+      },
+      {
+        "seq": 18,
+        "t": 1700000386000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Foundation Establishment",
+          "stage": "Late"
+        }
+      },
+      {
+        "seq": 19,
+        "t": 1700000418000,
+        "key": "firstTechnique",
+        "params": {
+          "technique": "Pill Refinement"
+        }
+      },
+      {
+        "seq": 20,
+        "t": 1700000435500,
+        "key": "breakthroughFail",
+        "params": {
+          "qi": "43200"
+        }
+      },
+      {
+        "seq": 21,
+        "t": 1700000438500,
+        "key": "newRealm",
+        "params": {
+          "realm": "Core Formation"
+        }
+      },
+      {
+        "seq": 22,
+        "t": 1700000446500,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Array Inscription"
+        }
+      },
+      {
+        "seq": 23,
+        "t": 1700000480500,
+        "key": "upgrade",
+        "params": {
+          "upgrade": "Heaven's Patience"
+        }
+      },
+      {
+        "seq": 24,
+        "t": 1700000505000,
+        "key": "breakthrough",
+        "params": {
+          "realm": "Core Formation",
+          "stage": "Middle"
+        }
+      },
+      {
+        "seq": 25,
+        "t": 1700000528000,
+        "key": "firstTechnique",
+        "params": {
+          "technique": "Sword Intent Contemplation"
+        }
+      }
+    ],
+    "logSeq": 26,
+    "settings": {
+      "notation": "suffix",
+      "motion": "system"
+    },
+    "lastSeen": 1700000540000,
+    "pendingOffline": {
+      "elapsedMs": 7200000,
+      "creditedMs": 7200000,
+      "gained": "24769.3426966685"
+    }
+  }
+}
