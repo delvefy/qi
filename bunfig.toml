@@ -1,0 +1,3 @@
+[test]
+# Unit tests live next to code in src/; Playwright specs in e2e/ are run by `bun run e2e`.
+root = "./src"
